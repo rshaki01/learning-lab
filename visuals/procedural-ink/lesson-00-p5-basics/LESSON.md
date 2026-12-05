@@ -54,5 +54,6 @@ following rules, instead of you placing each one by hand.
    plan for lesson 1.
 
 ## What I noticed
-
-_(Write your answers here.)_
+1. Nothing changes because the x1 y1 and x2 y2 are just flipped and the points are still identical. The directions may have changed but the end result is the same.
+2. It loops 60 times per second showing 60 variations of where the circle is generated as the points are randomly generated.
+3. These lines do not resemble a real life illustrations because they are perfectly straight and they are consistent. 
