@@ -2,7 +2,7 @@
 
 This is a playground that compiles small projects, UI components, creative coding experiments while mastering web development. 
 
-## What's in here>
+## What's in here
 
 - Javascript practice
 - UI components and interactions
