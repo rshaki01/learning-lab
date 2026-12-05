@@ -15,3 +15,4 @@ Every project is categorized:
 learning-lab/
 ├── javascript/
 ├── ui/
+└── visuals/
