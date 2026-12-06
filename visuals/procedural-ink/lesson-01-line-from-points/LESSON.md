@@ -80,10 +80,10 @@ perfection to show.
 
 ## What I noticed
 
-1. There is less variances in how shaky the line is. This is because there are actually less points now. There are 11 points. 10 lines. Changing it to 2, means there are 251 points and 250 lines, so there is more variances in the line's height position.
+1. There is less variances in how shaky the line is. This is because there are actually less points now. There are 11 points. 10 lines. Changing it to 2, means there are 251 points and 250 lines, so the direction changes more often. 
 
-2. It somewhat looks like a shaky hand but the different in height for each line is larger.
+2. It somewhat looks like a shaky hand but each point drifts drastically.
 
-3. It would need an x1 of 550 and a y of 350.
+3. makePoints needs a y1 and y2, which the function currently doesn't have. 
 
 

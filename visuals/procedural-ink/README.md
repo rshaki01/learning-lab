@@ -12,7 +12,7 @@ Each one builds on the one before.
 |---|--------|------|
 | 0 | [p5 basics](lesson-00-p5-basics/) | `setup` / `draw`, the canvas, coordinates (y points down) |
 | 1 | [A line made of points](lesson-01-line-from-points/) | Why `line()` looks fake; a stroke as an array of points |
-| 2 | A path is a list of points | `lerp`, even spacing |
+| 2 | [Points along any line](lesson-02-lerp/) | `lerp`, `dist`, points that always reach the end |
 | 3 | Direction at each point | Vectors: tangent and normal |
 | 4 | Giving a line width | Push points out left and right, fill the outline |
 | 5 | Tapered ends | Width envelope, `smoothstep` |
