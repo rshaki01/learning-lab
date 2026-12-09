@@ -124,5 +124,5 @@ left, with a dot on each of the triangle's points.
 ## What I noticed
 
 1. Yes there is always a point at the corner. This is because t always starts at 0 (the start) of the line and ends at 1 (the end of the line)
-2. Left doesn't look shaky. The vertical line doesn't look shaky because the X stays the same/
-3. 25, 75, 100
+2. Left doesn't look shaky. The vertical line doesn't look shaky because the X stays the same and we're adjusting Y. The shake occurs but it pushes the points up and down.
+3. 25, 75, 150
