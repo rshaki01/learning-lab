@@ -151,7 +151,7 @@ look equally shaky.
 ## What I noticed
 1. The ticks are now facing downwards. The line is now reversed, so the points become negative. For this reason, the normals also have a negative value.
 
-2. Prev is the first point in the loop as it starts off ensuring there is no point before it. Next starts off as the last point. 
+2. For the first point, prev is the point itself (there's nothing before it) and next is the point after it. From the second point onwards, prev is the point before and next is the point after. For the last point, next is the point itself (there's nothing after it). Without max and min, the first point would ask for points[-1] and the last for points[n]. Those don't exist (undefined), so the code would crash.
 
 3. The normal tickets themselves have a shake to it. This is expected because after shake, it alters the values for p.x and p.y so when we add directions and call draw normals, the normals will be drawn according to the new p.x p.y values
 
